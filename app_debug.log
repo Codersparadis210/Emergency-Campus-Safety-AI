@@ -1,0 +1,241 @@
+2026-04-04 17:39:14,508 INFO Searching for: Umass boston
+2026-04-04 17:39:16,648 INFO Selected: University of Massachusetts Boston, 150, Mount Vernon Street, Dorchester, Boston, Suffolk County, Massachusetts, 02125, United States -> (42.314068, -71.038713)
+2026-04-04 17:40:35,658 INFO Searching for: Umass boston
+2026-04-04 17:40:39,044 INFO Selected: University of Massachusetts Boston, 150, Mount Vernon Street, Dorchester, Boston, Suffolk County, Massachusetts, 02125, United States -> (42.314068, -71.038713)
+2026-04-04 18:14:40,161 INFO Searching: U
+2026-04-04 18:14:41,707 INFO Searching: Umass
+2026-04-04 18:14:45,081 INFO Selected: University of Massachusetts Boston, 150, Mount Vernon Street, Dorchester, Boston, Suffolk County, Massachusetts, 02125, United States \u2192 (42.314068, -71.038713)
+2026-04-04 18:20:26,608 INFO Walk With Me started — AI monitoring active.
+2026-04-04 18:20:30,505 INFO Walk session ended safely.
+2026-04-04 18:20:31,681 INFO Notifying Mom…
+2026-04-04 18:20:31,696 INFO \u2713 Mom notified.
+2026-04-04 18:20:34,354 INFO Notifying Dad…
+2026-04-04 18:20:34,371 INFO \u2713 Dad notified.
+2026-04-04 18:20:35,549 INFO Notifying Alex R.…
+2026-04-04 18:20:35,554 INFO \u2713 Alex R. notified.
+2026-04-04 18:20:37,110 INFO Notifying 911…
+2026-04-04 18:20:37,125 INFO \u2713 911 notified.
+2026-04-04 18:20:39,176 INFO Search a destination first.
+2026-04-04 18:20:51,980 INFO Selected: University of Massachusetts Boston, 150, Mount Vernon Street, Dorchester, Boston, Suffolk County, Massachusetts, 02125, United States \u2192 (42.314068, -71.038713)
+2026-04-04 18:21:30,886 INFO Search a destination first.
+2026-04-04 20:18:31,708 INFO Searching: umass
+2026-04-04 20:18:33,457 INFO Selected: University of Massachusetts Amherst, MA 116, Plainville, Hadley, Hampshire County, Massachusetts, 01003, United States \u2192 (42.389326, -72.528361)
+2026-04-04 20:35:51,524 INFO Searching for: umass
+2026-04-04 20:35:53,386 INFO Selected: University of Massachusetts Boston, 150, Mount Vernon Street, Dorchester, Boston, Suffolk County, Massachusetts, 02125, United States \u2192 (42.314068, -71.038713)
+2026-04-04 20:37:36,512 INFO \U0001f6b6 Walk With Me started — AI monitoring active.
+2026-04-04 20:37:54,263 INFO \u2713 Walk session ended safely.
+2026-04-04 20:37:58,068 INFO Notifying 911…
+2026-04-04 20:38:00,114 INFO \u2713 911 notified (offline log).
+2026-04-04 20:38:00,145 INFO Notifying 911…
+2026-04-04 20:38:02,214 INFO \u2713 911 notified (offline log).
+2026-04-04 20:38:07,628 INFO \U0001f4de Fake call initiated…
+2026-04-04 20:38:11,041 INFO \U0001f4de Fake call answered.
+2026-04-04 20:39:09,256 INFO \U0001f6a8 SOS TRIGGERED — alerting emergency contacts
+2026-04-04 20:39:19,326 INFO \u26a0 Select a destination first to share your journey.
+2026-04-04 20:39:28,797 INFO Searching for: umass boston
+2026-04-04 20:39:29,585 INFO Searching for: umass boston
+2026-04-04 20:39:33,068 INFO Selected: University of Massachusetts Boston, 150, Mount Vernon Street, Dorchester, Boston, Suffolk County, Massachusetts, 02125, United States \u2192 (42.314068, -71.038713)
+2026-04-04 20:40:18,400 INFO \U0001f4e1 Journey shared with Mom, Dad, Alex R..
+2026-04-04 20:45:42,651 INFO Searching for: Umass boston
+2026-04-04 20:45:42,832 INFO Searching for: Umass boston
+2026-04-04 20:45:44,025 INFO Selected: University of Massachusetts Boston, 150, Mount Vernon Street, Dorchester, Boston, Suffolk County, Massachusetts, 02125, United States \u2192 (42.314068, -71.038713)
+2026-04-04 20:46:43,584 INFO \U0001f4e1 Journey shared with Mom, Dad, Alex R..
+2026-04-04 20:47:25,258 INFO \U0001f6b6 Walk With Me started — AI monitoring active.
+2026-04-04 20:47:43,250 INFO \u26a0 AI detected pace slowdown — are you OK?
+2026-04-04 20:47:55,248 INFO \u26d4 AI: Movement stopped for 12s — alerting contacts
+2026-04-04 20:48:25,296 INFO \u26a0 AI: Route deviation detected
+2026-04-04 20:48:35,133 INFO \u2713 Walk session ended safely.
+2026-04-04 20:48:35,990 INFO \U0001f6b6 Walk With Me started — AI monitoring active.
+2026-04-04 20:48:44,847 INFO Notifying Mom…
+2026-04-04 20:48:46,898 INFO \u2713 Mom notified (offline log).
+2026-04-04 20:48:47,545 INFO Notifying Mom…
+2026-04-04 20:48:49,564 INFO \u2713 Mom notified (offline log).
+2026-04-04 20:48:55,988 INFO \u26a0 AI detected pace slowdown — are you OK?
+2026-04-04 20:49:07,982 INFO \u26d4 AI: Movement stopped for 12s — alerting contacts
+2026-04-04 20:49:14,729 INFO Notifying 911…
+2026-04-04 20:49:16,764 INFO \u2713 911 notified (offline log).
+2026-04-04 20:49:16,783 INFO \U0001f4de Fake call initiated…
+2026-04-04 20:49:25,327 INFO \U0001f4de Fake call answered.
+2026-04-04 20:49:38,986 INFO \u26a0 AI: Route deviation detected
+2026-04-04 20:49:41,045 INFO \u26a0 Check-in timer expired — alerting contacts!
+2026-04-04 21:40:45,866 INFO Searching for: umass
+2026-04-04 21:40:48,028 INFO Searching for: umass bost
+2026-04-04 21:40:49,504 INFO Search error: No results found
+2026-04-04 21:40:52,337 INFO Searching for: umass
+2026-04-04 21:40:55,100 INFO Selected: University of Massachusetts Boston, 150, Mount Vernon Street, Dorchester, Boston, Suffolk County, Massachusetts, 02125, United States \u2192 (42.314068, -71.038713)
+2026-04-04 21:41:55,355 INFO \U0001f4e1 Journey shared with Mom, Dad, Alex R..
+2026-04-04 21:42:02,038 INFO \U0001f6b6 Walk With Me started — AI monitoring active.
+2026-04-04 21:42:20,035 INFO \u26a0 AI detected pace slowdown — are you OK?
+2026-04-04 21:42:32,036 INFO \u26d4 AI: Movement stopped for 12s — alerting contacts
+2026-04-04 22:09:36,737 INFO Searching for: univer
+2026-04-04 22:09:39,176 INFO Searching for: university
+2026-04-04 22:09:41,583 INFO Selected: Massachusetts Institute of Technology, Technology Square, Cambridge, Middlesex County, Massachusetts, 02238, United States \u2192 (42.358253, -71.096627)
+2026-04-04 22:10:47,181 INFO \U0001f4e1 Journey shared with Mom, Dad, Alex R..
+2026-04-04 22:10:51,387 INFO \U0001f6b6 Walk With Me started — AI monitoring active.
+2026-04-04 22:11:09,388 INFO \u26a0 AI detected pace slowdown — are you OK?
+2026-04-04 22:11:21,387 INFO \u26d4 AI: Movement stopped for 12s — alerting contacts
+2026-04-04 22:11:51,392 INFO \u26a0 AI: Route deviation detected
+2026-04-04 22:11:57,833 INFO \u26a0 Check-in timer expired — alerting contacts!
+2026-04-04 22:32:06,597 INFO Searching for: univer
+2026-04-04 22:32:07,858 INFO Searching for: universi
+2026-04-04 22:32:09,901 INFO Searching for: university of m
+2026-04-04 22:32:14,293 INFO Searching for: university of
+2026-04-04 22:32:17,017 INFO Searching for: umass
+2026-04-04 22:32:18,515 INFO Selected: University of Massachusetts Boston, 150, Mount Vernon Street, Dorchester, Boston, Suffolk County, Massachusetts, 02125, United States \u2192 (42.314068, -71.038713)
+2026-04-04 22:32:45,511 INFO \U0001f4e1 Journey shared with Mom, Dad, Alex R..
+2026-04-04 22:33:05,273 INFO \U0001f6b6 Walk With Me started — AI monitoring active.
+2026-04-04 22:33:17,858 INFO \u2713 Walk session ended safely.
+2026-04-04 22:38:18,779 INFO \U0001f4de Fake call initiated…
+2026-04-04 22:38:25,199 INFO \U0001f4de Fake call answered.
+2026-04-04 22:49:34,662 INFO Searching for: cambri
+2026-04-04 22:49:35,558 INFO Searching for: cambridge
+2026-04-04 22:49:39,098 INFO Selected: Cambridge, Middlesex County, Massachusetts, United States \u2192 (42.365635, -71.104002)
+2026-04-04 23:00:03,105 INFO \U0001f4e1 Journey shared with Mom, Dad, Alex R..
+2026-04-05 00:32:46,104 INFO Searching for: umass boston
+2026-04-05 00:32:47,021 INFO Searching for: umass boston
+2026-04-05 00:32:48,175 INFO Selected: University of Massachusetts Boston, 150, Mount Vernon Street, Dorchester, Boston, Suffolk County, Massachusetts, 02125, United States \u2192 (42.314068, -71.038713)
+2026-04-05 01:07:37,183 INFO Searching for: cambr
+2026-04-05 01:07:37,939 INFO Searching for: cambri
+2026-04-05 01:07:39,136 INFO Searching for: cambridge
+2026-04-05 01:07:40,734 INFO Selected: Cambridge, Middlesex County, Massachusetts, United States \u2192 (42.365635, -71.104002)
+2026-04-05 01:09:02,168 INFO \U0001f3e5 Emergency services added to map (hospitals, police, fire stations)
+2026-04-05 01:09:42,739 INFO \U0001f4e1 Journey shared with Mom, Dad, Alex R..
+2026-04-05 01:09:57,305 INFO \U0001f534 Distress mode activated
+2026-04-05 01:09:57,306 INFO \U0001f534 Distress mode activated — screen blacked, contacts alerted.
+2026-04-05 01:09:57,320 INFO \U0001f534 DISTRESS MODE ACTIVATED — screen blacked, recording started
+2026-04-05 01:10:15,054 INFO \u2705 Distress mode exited via safe word
+2026-04-05 01:10:15,055 INFO \u2705 Distress mode exited safely.
+2026-04-05 01:10:43,300 INFO \U0001f534 Distress mode activated
+2026-04-05 01:10:43,300 INFO \U0001f534 Distress mode activated — screen blacked, contacts alerted.
+2026-04-05 01:10:43,308 INFO \U0001f534 DISTRESS MODE ACTIVATED — screen blacked, recording started
+2026-04-05 01:10:55,258 INFO \u2705 Distress mode exited via safe word
+2026-04-05 01:10:55,258 INFO \u2705 Distress mode exited safely.
+2026-04-05 01:11:01,867 INFO \U0001f514 EMERGENCY ALARM TRIGGERED — alerting contacts
+2026-04-05 01:11:49,139 INFO \U0001f693 Nearest police patrol car notified.
+2026-04-05 01:12:31,391 INFO \U0001f4de Fake call initiated…
+2026-04-05 01:12:38,625 INFO \U0001f4de Fake call answered.
+2026-04-05 01:13:31,755 INFO Notifying Mom…
+2026-04-05 01:13:33,796 INFO \u2713 Mom notified (offline log).
+2026-04-05 01:13:34,055 INFO Notifying Mom…
+2026-04-05 01:13:36,116 INFO \u2713 Mom notified (offline log).
+2026-04-05 01:13:38,862 INFO Notifying Dad…
+2026-04-05 01:13:40,916 INFO \u2713 Dad notified (offline log).
+2026-04-05 01:13:40,921 INFO Notifying Alex R.…
+2026-04-05 01:13:42,969 INFO \u2713 Alex R. notified (offline log).
+2026-04-05 01:14:09,751 INFO Searching for: Cam
+2026-04-05 01:14:10,885 INFO Searching for: Cambri
+2026-04-05 01:14:15,090 INFO Searching for: Cambridge
+2026-04-05 01:14:17,281 INFO Selected: Cambridge, Middlesex County, Massachusetts, United States \u2192 (42.365635, -71.104002)
+2026-04-05 01:14:31,955 INFO \u26a0 Check-in timer expired — alerting contacts!
+2026-04-05 01:14:39,169 WARNING Claude API error: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages
+2026-04-05 01:14:54,278 WARNING Claude API error: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages
+2026-04-05 05:19:54,876 INFO Searching for: umass boston
+2026-04-05 05:19:55,236 INFO Searching for: umass boston
+2026-04-05 05:19:56,597 INFO Selected: University of Massachusetts Boston, 150, Mount Vernon Street, Dorchester, Boston, Suffolk County, Massachusetts, 02125, United States \u2192 (42.314068, -71.038713)
+2026-04-05 05:23:22,065 INFO Searching for: umass
+2026-04-05 05:23:23,532 INFO Searching for: umass boston
+2026-04-05 05:23:23,994 INFO Searching for: umass boston
+2026-04-05 05:23:24,706 INFO Selected: University of Massachusetts Boston, 150, Mount Vernon Street, Dorchester, Boston, Suffolk County, Massachusetts, 02125, United States \u2192 (42.314068, -71.038713)
+2026-04-05 05:25:00,087 INFO \U0001f514 EMERGENCY ALARM TRIGGERED — alerting contacts
+2026-04-05 05:25:09,996 INFO \U0001f6b6 Walk With Me started — AI monitoring active.
+2026-04-05 05:25:16,295 INFO \u2713 Walk session ended safely.
+2026-04-05 05:25:20,934 INFO \U0001f693 Nearest police patrol car notified.
+2026-04-05 05:25:32,582 INFO Notifying 911…
+2026-04-05 05:25:34,604 INFO \u2713 911 notified (offline log).
+2026-04-05 05:25:34,615 INFO Notifying 911…
+2026-04-05 05:25:36,637 INFO \u2713 911 notified (offline log).
+2026-04-05 05:25:37,738 INFO Notifying Alex R.…
+2026-04-05 05:25:39,766 INFO \u2713 Alex R. notified (offline log).
+2026-04-05 05:25:39,779 INFO Notifying Mom…
+2026-04-05 05:25:41,810 INFO \u2713 Mom notified (offline log).
+2026-04-05 05:25:41,819 INFO Notifying Dad…
+2026-04-05 05:25:43,837 INFO \u2713 Dad notified (offline log).
+2026-04-05 05:25:49,251 INFO \U0001f6a8 SOS TRIGGERED — alerting emergency contacts
+2026-04-05 05:27:20,752 INFO Searching for: umass boston
+2026-04-05 05:27:21,222 INFO Searching for: umass boston
+2026-04-05 05:27:21,994 INFO Selected: University of Massachusetts Boston, 150, Mount Vernon Street, Dorchester, Boston, Suffolk County, Massachusetts, 02125, United States \u2192 (42.314068, -71.038713)
+2026-04-05 05:30:26,634 INFO \U0001f4de Fake call initiated…
+2026-04-05 05:30:29,266 INFO Call declined.
+2026-04-05 05:31:00,345 INFO \U0001f3e5 Emergency services added to map (hospitals, police, fire stations)
+2026-04-05 05:31:04,692 INFO \U0001f3e5 Emergency services added to map (hospitals, police, fire stations)
+2026-04-05 05:43:50,188 INFO \U0001f198 Speed-trap SOS triggered (Ctrl+Space)!
+2026-04-05 05:43:50,190 INFO \U0001f6a8 SOS TRIGGERED — alerting emergency contacts
+2026-04-05 05:45:04,146 INFO Searching: umas sboston
+2026-04-05 05:45:04,592 INFO Searching: umas sboston
+2026-04-05 05:45:05,707 INFO Search error: No results
+2026-04-05 05:45:05,710 INFO Search error: No results
+2026-04-05 05:45:09,943 INFO Searching: umass boston
+2026-04-05 05:45:10,414 INFO Searching: umass boston
+2026-04-05 05:45:11,520 INFO Selected: University of Massachusetts Boston, 150, Mount Vernon Street \u2192 (42.31407,-71.03871)
+2026-04-05 05:46:13,804 INFO \U0001f4cd Incident reported: Suspicious Person
+2026-04-05 05:46:19,606 INFO \U0001f3e5 Emergency services displayed on map
+2026-04-05 05:46:20,887 INFO \U0001f3e5 Emergency services displayed on map
+2026-04-05 05:46:21,761 INFO \U0001f3e5 Emergency services displayed on map
+2026-04-05 05:46:24,869 INFO \U0001f3e5 Emergency services displayed on map
+2026-04-05 05:46:33,046 INFO \U0001f3e5 Emergency services displayed on map
+2026-04-05 05:46:50,287 INFO \U0001f514 EMERGENCY ALARM triggered — broadcasting location
+2026-04-05 05:47:01,621 INFO \U0001f534 Distress mode active — contacts alerted silently
+2026-04-05 05:47:01,641 INFO DISTRESS MODE ACTIVATED
+2026-04-05 05:47:07,401 INFO Distress exited via safe word
+2026-04-05 05:47:07,403 INFO \u2705 Distress mode exited via safe word
+2026-04-05 05:47:14,009 INFO \U0001f693 Nearest police patrol notified
+2026-04-05 05:47:17,298 INFO Notifying 911…
+2026-04-05 05:47:19,347 INFO \u2713 911 notified (offline).
+2026-04-05 05:47:20,866 INFO Notifying 911…
+2026-04-05 05:47:22,917 INFO \u2713 911 notified (offline).
+2026-04-05 05:47:24,607 INFO Notifying Alex R.…
+2026-04-05 05:47:26,640 INFO \u2713 Alex R. notified (offline).
+2026-04-05 05:47:26,653 INFO Notifying Mom…
+2026-04-05 05:47:28,711 INFO \u2713 Mom notified (offline).
+2026-04-05 05:47:28,720 INFO Notifying Dad…
+2026-04-05 05:47:30,747 INFO \u2713 Dad notified (offline).
+2026-04-05 05:48:31,778 INFO \U0001f46b Buddy session started — code: SAFE-8031
+2026-04-05 06:03:33,727 INFO \U0001f534 Distress mode active — contacts alerted silently
+2026-04-05 06:03:33,756 INFO DISTRESS MODE ACTIVATED
+2026-04-05 06:03:46,392 INFO Distress exited via safe word
+2026-04-05 06:03:46,394 INFO \u2705 Distress mode exited via safe word
+2026-04-05 07:04:45,760 INFO \U0001f3e5 Emergency services displayed on map
+2026-04-05 07:05:03,425 INFO \U0001f4cd Incident reported: Assault
+2026-04-05 07:05:16,760 INFO Searching: umass bo
+2026-04-05 07:05:17,634 INFO Searching: umass bos
+2026-04-05 07:05:18,747 INFO Searching: umass boston
+2026-04-05 07:05:19,069 INFO Searching: umass boston
+2026-04-05 07:05:19,986 INFO Selected: University of Massachusetts Boston, 150, Mount Vernon Street \u2192 (42.31407,-71.03871)
+2026-04-05 07:06:15,685 INFO \U0001f4e1 Journey shared with Mom, Dad, Alex R..
+2026-04-05 07:07:33,017 INFO \U0001f46b Buddy session started — code: SAFE-2917
+2026-04-05 07:07:55,417 INFO \U0001f693 Nearest police patrol notified
+2026-04-05 07:08:05,531 INFO \U0001f514 EMERGENCY ALARM triggered — broadcasting location
+2026-04-05 07:08:14,168 INFO \U0001f3e5 Emergency services displayed on map
+2026-04-05 07:09:02,567 INFO \U0001f6a8 SOS TRIGGERED — alerting emergency contacts
+2026-04-05 07:09:19,517 INFO \U0001f534 Distress mode active — contacts alerted silently
+2026-04-05 07:09:19,527 INFO DISTRESS MODE ACTIVATED
+2026-04-05 07:10:44,496 INFO \U0001f534 Distress mode active — contacts alerted silently
+2026-04-05 07:10:44,507 INFO DISTRESS MODE ACTIVATED
+2026-04-05 07:10:48,520 INFO Distress exited via safe word
+2026-04-05 07:10:48,521 INFO \u2705 Distress mode exited via safe word
+2026-04-05 07:13:42,820 WARNING Claude API: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages
+2026-04-05 07:14:20,503 INFO Searching: cambr
+2026-04-05 07:14:21,112 INFO Searching: cambri
+2026-04-05 07:14:21,977 INFO Searching: cambridge
+2026-04-05 07:14:22,422 INFO Searching: cambridge
+2026-04-05 07:14:23,214 INFO Selected: Cambridge, Middlesex County, Massachusetts, United States \u2192 (42.36563,-71.10400)
+2026-04-05 07:14:55,214 INFO Searching: cambridge
+2026-04-05 07:14:56,348 INFO Selected: Cambridge, Middlesex County, Massachusetts, United States \u2192 (42.36563,-71.10400)
+2026-04-05 07:20:04,262 INFO \U0001f3e5 Emergency services displayed on map
+2026-04-05 07:45:56,587 INFO \u26a0 Search a destination first.
+2026-04-05 07:46:02,451 INFO Searching: umass boston
+2026-04-05 07:46:02,473 INFO Searching: umass boston
+2026-04-05 07:46:03,626 INFO Selected: University of Massachusetts Boston, 150, Mount Vernon Street \u2192 (42.31407,-71.03871)
+2026-04-05 07:47:38,419 INFO \U0001f3e5 Emergency services displayed on map
+2026-04-05 07:47:41,958 INFO \U0001f4cd Incident reported: Suspicious Person
+2026-04-05 07:47:49,656 INFO \U0001f534 Distress mode active — contacts alerted silently
+2026-04-05 07:47:49,667 INFO DISTRESS MODE ACTIVATED
+2026-04-05 07:48:08,691 INFO Distress exited via safe word
+2026-04-05 07:48:08,692 INFO \u2705 Distress mode exited via safe word
+2026-04-05 07:48:14,510 INFO \U0001f693 Nearest police patrol notified
+2026-04-05 07:48:20,427 INFO \U0001f46b Buddy session started — code: SAFE-1184
+2026-04-05 07:49:05,912 INFO Searching: umass
+2026-04-05 07:49:08,189 INFO Searching: umass boston
+2026-04-05 07:49:08,616 INFO Searching: umass boston
+2026-04-05 07:49:09,414 INFO Selected: University of Massachusetts Boston, 150, Mount Vernon Street \u2192 (42.31407,-71.03871)
+2026-04-05 07:50:54,795 INFO \U0001f46b Buddy session started — code: SAFE-6652
